@@ -99,4 +99,4 @@ systemctl start dhcpcd@enp0s26u1u2
 
 systemctl enable dhcpcd@enp0s26u1u2
 
-pacman -S slim awesome
+pacman -S slim awesome rlwrap vicious
