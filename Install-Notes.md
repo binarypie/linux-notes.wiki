@@ -1,51 +1,84 @@
 wifi-menu wlan0
+
 gdisk
+
 - 512MB ef00 
+
 - ROD lvm
+
 mkfs.vfat -F32 /dev/sda1
+
 mkfs.ext4 /dev/sda2
+
 mount /dev/sda2 /mnt
+
 mkdir /mnt/boot/efi -p
+
 mount /dev/sda1 /mnt/boot/efi
+
 pacstrap /mnt/ base base-devel
+
 genfstab -U -p /mnt >> /mnt/etc/fstab
+
 pacman -Sy
+
 pacman -S vim
+
 vim /mnt/etc/fstab
+
 modprobe efivars
+
 arch-chroot /mnt
 
 pacman -S zsh git gvim wireless_tools wpa_supplicant wpa_actiond dialog sudo
 
 vim /etc/locale.gen 
+
  - en_US.UTF-8 UTF-8
+
 locale-gen
+
 ln -s /usr/share/zoneinfo/America/Los_Angeles /etc/localtime
+
 hwclock --systohc --utc
 
 pacman -S efibootmgr
+
 mkdir /boot/efi/EFI/arch/
+
 cp /boot/vmlinuz-linux /boot/efi/EFI/arch/vmlinuz-arch.efi
+
 cp /boot/initramfs-linux.img /boot/efi/EFI/arch/initramfs-arch.img
+
 cp /boot/initramfs-linux-fallback.img /boot/efi/EFI/arch/initramfs-arch-fallback.img
+
 modprobe efivars
+
 blkid
+
 echo "root=UUID=$(blkid /dev/sda1 -o value -s UUID) ro rootfstype=ext4 add_efi_memmap initrd=\\EFI\\arch\\initramfs-arch.img" | iconv -f ascii -t ucs2 | efibootmgr -c -g -d /dev/sda -p 1 -L "Arch Linux" -l '\EFI\arch\vmlinuz-arch.efi' -@ -
 
 passwd
+
 useradd -m -g users -G wheel -s /bin/zsh binarypie
+
 passwd binarypie
 
 systemctl enable net-auto-wireless.service
 
 exit
+
 umount /mnt/boot/efi
+
 umount /mnt
+
 reboot
 
 
-# Login
+> Login
 
-# For some reason this wasn't the same after restart
+> For some reason this wasn't the same after restart
+
 vim /etc/conf.d/netcfg
+
 WIRELESS_INTERFACE="wlp3s0"
