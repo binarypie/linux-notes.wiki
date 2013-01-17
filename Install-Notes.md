@@ -3,6 +3,7 @@ wifi-menu wlan0
 gdisk
 
 > 512MB ef00 
+
 > Rest of disk as lvm
 
 mkfs.vfat -F32 /dev/sda1
@@ -75,6 +76,7 @@ reboot
 
 
 > Login
+
 > For some reason this wasn't the same after restart
 
 vim /etc/conf.d/netcfg
@@ -107,6 +109,7 @@ cp /etc/xdg/awesome/rc.lua ~/.config/awesome/
 vim .config/awesome/rc.lua
 
 > terminal = "urxvt"
+
 > editor = "vim"
 
 pacman -S xf86-input-synaptics
@@ -114,13 +117,17 @@ pacman -S xf86-input-synaptics
 vim ~/.xinitrc
 
 > if [ -f $HOME/.Xmodmap ]; then
+
 >    /usr/bin/xmodmap $HOME/.Xmodmap
+
 > fi
 
 vim ~/.Xmodmap
 
 > keycode 66 = Control_L
+
 > clear Lock
+
 > add Control = Control_L
 
 xmodemap ~/.Xmodmap=
