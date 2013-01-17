@@ -99,4 +99,16 @@ systemctl start dhcpcd@enp0s26u1u2
 
 systemctl enable dhcpcd@enp0s26u1u2
 
-pacman -S slim awesome rlwrap vicious
+pacman -S slim awesome rlwrap vicious urxvt
+
+sudo systemctl enable slim.service
+
+mkdir -p ~/.config/awesome/
+
+cp /etc/xdg/awesome/rc.lua ~/.config/awesome/
+
+vim .config/awesome/rc.lua
+
+> terminal = "urxvt"
+
+> editor = "vim"
