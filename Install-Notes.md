@@ -93,3 +93,6 @@ alsamixer
 
 sudo pacman -S xorg-server xorg-xinit xorg-server-utils mesa xf86-video-intel
 
+systemctl start dhcpcd@enp0s26u1u2
+
+systemctl enable dhcpcd@enp0s26u1u2
