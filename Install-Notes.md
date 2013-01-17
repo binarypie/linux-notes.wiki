@@ -2,9 +2,9 @@ wifi-menu wlan0
 
 gdisk
 
-- 512MB ef00 
+> 512MB ef00 
 
-- ROD lvm
+> Rest of disk as lvm
 
 mkfs.vfat -F32 /dev/sda1
 
@@ -34,7 +34,7 @@ pacman -S zsh git gvim wireless_tools wpa_supplicant wpa_actiond dialog sudo
 
 vim /etc/locale.gen 
 
- - en_US.UTF-8 UTF-8
+> en_US.UTF-8 UTF-8
 
 locale-gen
 
@@ -82,3 +82,14 @@ reboot
 vim /etc/conf.d/netcfg
 
 WIRELESS_INTERFACE="wlp3s0"
+
+sudo pacman -S alsa-utils
+
+alsamixer
+
+> m umute
+
+> max vol
+
+sudo pacman -S xorg-server xorg-xinit xorg-server-utils mesa xf86-video-intel
+
