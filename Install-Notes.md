@@ -83,7 +83,7 @@ vim /etc/conf.d/netcfg
 
 WIRELESS_INTERFACE="wlp3s0"
 
-sudo pacman -S alsa-utils
+pacman -S alsa-utils
 
 alsamixer
 
@@ -91,10 +91,12 @@ alsamixer
 
 > max vol
 
-sudo pacman -S xorg-server xorg-xinit xorg-server-utils mesa xf86-video-intel
+pacman -S xorg-server xorg-xinit xorg-server-utils mesa xf86-video-intel
 
 pacman -S ifplugd
 
 systemctl start dhcpcd@enp0s26u1u2
 
 systemctl enable dhcpcd@enp0s26u1u2
+
+pacman -S slim awesome
