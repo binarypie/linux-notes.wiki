@@ -86,8 +86,9 @@ pacman -S alsa-utils
 
 alsamixer
 
-> m umute
-> max vol
+`m umute`
+
+`max vol`
 
 pacman -S xorg-server xorg-xinit xorg-server-utils mesa xf86-video-intel
 
@@ -121,11 +122,11 @@ vim ~/.xinitrc
 
 vim ~/.Xmodmap
 
-> keycode 66 = Control_L
+`keycode 66 = Control_L`
 
-> clear Lock
+`clear Lock`
 
-> add Control = Control_L
+`add Control = Control_L`
 
 xmodmap ~/.Xmodmap
 
