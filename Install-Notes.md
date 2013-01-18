@@ -132,3 +132,5 @@ vim ~/.Xmodmap
 
 xmodmap ~/.Xmodmap
 
+pacman -S p7zip
+
