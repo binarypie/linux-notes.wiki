@@ -116,11 +116,9 @@ pacman -S xf86-input-synaptics
 
 vim ~/.xinitrc
 
-> if [ -f $HOME/.Xmodmap ]; then
+> [[ -f ~/.Xresources ]] && xrdb -merge ~/.Xresources
 
->    /usr/bin/xmodmap $HOME/.Xmodmap
-
-> fi
+> [[ -f ~/.Xmodmap ]] && xmodmap ~/.Xmodmap
 
 vim ~/.Xmodmap
 
@@ -133,4 +131,3 @@ vim ~/.Xmodmap
 xmodmap ~/.Xmodmap
 
 pacman -S p7zip
-
