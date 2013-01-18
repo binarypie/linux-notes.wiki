@@ -2,9 +2,9 @@ wifi-menu wlan0
 
 gdisk
 
-> 512MB ef00 
+`512MB ef00`
 
-> Rest of disk as lvm
+`Rest of disk as lvm`
 
 mkfs.vfat -F32 /dev/sda1
 
@@ -34,7 +34,7 @@ pacman -S zsh git gvim wireless_tools wpa_supplicant wpa_actiond dialog sudo
 
 vim /etc/locale.gen 
 
-> en_US.UTF-8 UTF-8
+`en_US.UTF-8 UTF-8`
 
 locale-gen
 
@@ -74,7 +74,6 @@ umount /mnt
 
 reboot
 
-
 > Login
 
 > For some reason this wasn't the same after restart
@@ -108,17 +107,17 @@ cp /etc/xdg/awesome/rc.lua ~/.config/awesome/
 
 vim .config/awesome/rc.lua
 
-> terminal = "urxvt"
+`terminal = "urxvt"`
 
-> editor = "vim"
+`editor = "vim"`
 
 pacman -S xf86-input-synaptics
 
 vim ~/.xinitrc
 
-> [[ -f ~/.Xresources ]] && xrdb -merge ~/.Xresources
+`[[ -f ~/.Xresources ]] && xrdb -merge ~/.Xresources`
 
-> [[ -f ~/.Xmodmap ]] && xmodmap ~/.Xmodmap
+`[[ -f ~/.Xmodmap ]] && xmodmap ~/.Xmodmap`
 
 vim ~/.Xmodmap
 
