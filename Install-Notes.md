@@ -116,6 +116,8 @@ pacman -S xf86-input-synaptics
 
 vim ~/.xinitrc
 
+`export LANG=en_US.UTF-8`
+
 `[[ -f ~/.Xresources ]] && xrdb -merge ~/.Xresources`
 
 `[[ -f ~/.Xmodmap ]] && xmodmap ~/.Xmodmap`
@@ -130,4 +132,4 @@ vim ~/.Xmodmap
 
 xmodmap ~/.Xmodmap
 
-pacman -S p7zip
+pacman -S p7zip acpi pm-utils
