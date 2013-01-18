@@ -130,4 +130,5 @@ vim ~/.Xmodmap
 
 > add Control = Control_L
 
-xmodemap ~/.Xmodmap=
+xmodmap ~/.Xmodmap
+
