@@ -150,8 +150,6 @@ ssh-keygen -t rsa -b 4048
 
 pacman -S gimp vlc shotwell inkscape
 
-https://aur.archlinux.org/packages/google-musicmanager
-
 pacman -S pulseaudio pulseaudio-alsa
 
 pacman -S xlockmore
@@ -161,3 +159,13 @@ pacman -S ttf-droid ttf-ubuntu-font-family ttf-freefont
 pacman -S acpid
 
 systemctl enable acpid.service
+
+pacman -S base_devel
+
+AUR
+
+> https://aur.archlinux.org/packages/google-musicmanager
+
+> https://aur.archlinux.org/packages/chromium-pepper-flash
+
+> 
