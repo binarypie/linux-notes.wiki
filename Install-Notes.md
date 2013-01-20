@@ -147,3 +147,5 @@ pacman -S feh lxapperance gtk-engine-unico gtk-engine-murrine
 pacman -S openssh
 
 ssh-keygen -t rsa -b 4048
+
+pacman -S gimp vlc gimp shotwell inkscape banshee
