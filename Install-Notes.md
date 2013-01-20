@@ -154,8 +154,4 @@ https://aur.archlinux.org/packages/google-musicmanager
 
 pacman -S pulseaudio pulseaudio-alsa
 
-pacman -S xscreensaver
-
-vim ~/.xinitrc
-
-> /usr/bin/xscreensaver -no-splash &
+pacman -S xlockmore
