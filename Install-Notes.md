@@ -143,3 +143,7 @@ pacman -S p7zip acpi pm-utils
 pacman -S feh lxapperance gtk-engine-unico gtk-engine-murrine
 
 > THEME: http://gnome-look.org/content/show.php/MediterraneanNight?content=148398
+
+pacman -S openssh
+
+ssh-keygen -t rsa -b 4048
