@@ -148,8 +148,14 @@ pacman -S openssh
 
 ssh-keygen -t rsa -b 4048
 
-pacman -S gimp vlc gimp shotwell inkscape banshee
+pacman -S gimp vlc shotwell inkscape
 
 https://aur.archlinux.org/packages/google-musicmanager
 
 pacman -S pulseaudio pulseaudio-alsa
+
+pacman -S xscreensaver
+
+vim ~/.xinitrc
+
+> /usr/bin/xscreensaver -no-splash &
