@@ -132,4 +132,10 @@ vim ~/.Xmodmap
 
 xmodmap ~/.Xmodmap
 
+pacman -S udevil
+
+vim ~/.xinitrc
+
+> devmon &
+
 pacman -S p7zip acpi pm-utils
