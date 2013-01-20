@@ -149,3 +149,5 @@ pacman -S openssh
 ssh-keygen -t rsa -b 4048
 
 pacman -S gimp vlc gimp shotwell inkscape banshee
+
+https://aur.archlinux.org/packages/google-musicmanager
