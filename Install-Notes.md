@@ -139,3 +139,7 @@ vim ~/.xinitrc
 > devmon &
 
 pacman -S p7zip acpi pm-utils
+
+pacman -S feh lxapperance gtk-engine-unico gtk-engine-murrine
+
+> THEME: http://gnome-look.org/content/show.php/Plane-Gtk3?content=156309&PHPSESSID=e8cdc8550de4ac898fac3b56a7caf138
