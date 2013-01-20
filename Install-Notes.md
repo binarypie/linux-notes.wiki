@@ -168,4 +168,6 @@ AUR
 
 > https://aur.archlinux.org/packages/chromium-pepper-flash
 
+> https://aur.archlinux.org/packages/shutter/
+
 pacman -S guvcview
