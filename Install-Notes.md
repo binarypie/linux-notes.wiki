@@ -132,7 +132,7 @@ vim ~/.Xmodmap
 
 xmodmap ~/.Xmodmap
 
-pacman -S udevil
+pacman -S udevil lsof eject wget gksu spacefm
 
 vim ~/.xinitrc
 
