@@ -190,4 +190,4 @@ AUR
 
 > https://aur.archlinux.org/packages/shutter/
 
-pacman -S guvcview
+pacman -S guvcview s3cmd xsel xclip urxvt-perls
