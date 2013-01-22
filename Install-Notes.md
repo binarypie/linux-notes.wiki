@@ -191,3 +191,18 @@ AUR
 > https://aur.archlinux.org/packages/shutter/
 
 pacman -S guvcview s3cmd xsel xclip urxvt-perls jre7-openjdk
+
+AUR 
+
+> https://aur.archlinux.org/packages/asoundconf/
+
+AUR
+
+> https://aur.archlinux.org/packages/python2-iso8601/
+
+> https://aur.archlinux.org/packages/pyexiv2/
+
+> https://aur.archlinux.org/packages/googlecl/
+
+> https://aur.archlinux.org/packages/picasasync/
+
