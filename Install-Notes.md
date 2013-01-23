@@ -206,3 +206,8 @@ AUR
 
 > https://aur.archlinux.org/packages/picasasync/
 
+pacman -S go
+
+AUR
+
+> https://aur.archlinux.org/packages/google-appengine-go/
