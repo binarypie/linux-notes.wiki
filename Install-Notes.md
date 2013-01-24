@@ -217,3 +217,9 @@ pacman -S xbindkeys
 AUR
 
 > https://aur.archlinux.org/packages/google-talkplugin/
+
+> https://aur.archlinux.org/packages.php?ID=11453
+
+> https://aur.archlinux.org/packages/colorhug-client/
+
+> https://aur.archlinux.org/packages/dispcalgui/
