@@ -211,3 +211,5 @@ pacman -S go
 AUR
 
 > https://aur.archlinux.org/packages/google-appengine-go/
+
+pacman -S xbindkeys
