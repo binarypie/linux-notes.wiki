@@ -213,3 +213,7 @@ AUR
 > https://aur.archlinux.org/packages/google-appengine-go/
 
 pacman -S xbindkeys
+
+AUR
+
+> https://aur.archlinux.org/packages/google-talkplugin/
