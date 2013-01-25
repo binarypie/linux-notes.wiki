@@ -235,3 +235,7 @@ fix keys for pacman
 pacman-key --populate archlinux
 
 pacmn -S mercurial svn
+
+enable power saving for lid and the like
+
+https://wiki.archlinux.org/index.php/Systemd#ACPI_power_management
