@@ -233,3 +233,5 @@ https://wiki.archlinux.org/index.php/UEFI_Bootloaders#Systemd_Automation
 fix keys for pacman
 
 pacman-key --populate archlinux
+
+pacmn -S mercurial svn
