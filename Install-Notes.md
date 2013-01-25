@@ -223,3 +223,9 @@ AUR
 > https://aur.archlinux.org/packages/colorhug-client/
 
 > https://aur.archlinux.org/packages/dispcalgui/
+
+> did a kernel upgrade and forgot to move files to /boot/efi/EFI/arch... 
+
+fix keys for pacman
+
+pacman-key --populate archlinux
