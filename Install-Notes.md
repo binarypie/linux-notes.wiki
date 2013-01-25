@@ -226,6 +226,10 @@ AUR
 
 > did a kernel upgrade and forgot to move files to /boot/efi/EFI/arch... 
 
+Install systemd path and service
+
+https://wiki.archlinux.org/index.php/UEFI_Bootloaders#Systemd_Automation
+
 fix keys for pacman
 
 pacman-key --populate archlinux
