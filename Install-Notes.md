@@ -170,10 +170,6 @@ AUR
 
 pacman -S guvcview s3cmd xsel xclip urxvt-perls jre7-openjdk
 
-AUR 
-
-> https://aur.archlinux.org/packages/asoundconf/
-
 AUR
 
 > https://aur.archlinux.org/packages/python2-iso8601/
@@ -221,3 +217,5 @@ https://wiki.archlinux.org/index.php/Systemd#ACPI_power_management
 pacman -S mupdf
 
 pacman -S archlinux-keyring gnupg libcryptui
+
+rmmod pcspkr
