@@ -168,28 +168,6 @@ AUR
 
 > https://aur.archlinux.org/packages/chromium-pepper-flash
 
-> https://aur.archlinux.org/packages/perl-gtk2-imageview/
-
-> https://aur.archlinux.org/packages/perl-gtk2-unique/
-
-> https://aur.archlinux.org/packages/perl-proc-simple/
-
-> https://aur.archlinux.org/packages/perl-proc-processtable/
-
-> https://aur.archlinux.org/packages/perl-yaml-tiny/
-
-> https://aur.archlinux.org/packages/perl-data-random/
-
-> https://aur.archlinux.org/packages/perl-mouse/
-
-> https://aur.archlinux.org/packages/perl-net-oauth/
-
-> https://aur.archlinux.org/packages/perl-net-dropbox-api/
-
-> https://aur.archlinux.org/packages/perl-goo-canvas/
-
-> https://aur.archlinux.org/packages/shutter/
-
 pacman -S guvcview s3cmd xsel xclip urxvt-perls jre7-openjdk
 
 AUR 
