@@ -241,3 +241,5 @@ enable power saving for lid and the like
 https://wiki.archlinux.org/index.php/Systemd#ACPI_power_management
 
 pacman -S mupdf
+
+pacman -S archlinux-keyring gnupg libcryptui
