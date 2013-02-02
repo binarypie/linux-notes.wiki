@@ -156,10 +156,6 @@ pacman -S xlockmore
 
 pacman -S ttf-droid ttf-ubuntu-font-family ttf-freefont
 
-pacman -S acpid
-
-systemctl enable acpid.service
-
 pacman -S base_devel
 
 AUR
