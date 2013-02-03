@@ -215,3 +215,5 @@ pacman -S mupdf
 pacman -S archlinux-keyring gnupg libcryptui
 
 rmmod pcspkr
+
+synclient HorizTwoFingerScroll=1
