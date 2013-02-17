@@ -217,3 +217,15 @@ pacman -S archlinux-keyring gnupg libcryptui
 rmmod pcspkr
 
 synclient HorizTwoFingerScroll=1
+
+pacman -S networkmanager networkmanager-openvpn network-manager-applet
+
+systemctl stop net-auto-wireless.service
+
+systemctl disable net-auto-wireless.service
+
+systemctl enable NetworkManager
+
+systemctl start NetworkManager
+
+
