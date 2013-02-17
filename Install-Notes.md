@@ -32,9 +32,11 @@ arch-chroot /mnt
 
 pacman -S zsh git gvim wireless_tools wpa_supplicant wpa_actiond dialog sudo
 
-vim /etc/locale.gen 
+> vim /etc/locale.gen 
 
-`en_US.UTF-8 UTF-8`
+```
+en_US.UTF-8 UTF-8
+```
 
 locale-gen
 
@@ -106,29 +108,30 @@ mkdir -p ~/.config/awesome/
 
 cp /etc/xdg/awesome/rc.lua ~/.config/awesome/
 
-vim .config/awesome/rc.lua
+> vim .config/awesome/rc.lua
 
-`terminal = "urxvt"`
-
-`editor = "vim"`
+```
+terminal = "urxvt"`
+editor = "vim"`
+```
 
 pacman -S xf86-input-synaptics
 
-vim ~/.xinitrc
+> vim ~/.xinitrc
 
-`export LANG=en_US.UTF-8`
+```
+export LANG=en_US.UTF-8`
+[[ -f ~/.Xresources ]] && xrdb -merge ~/.Xresources`
+[[ -f ~/.Xmodmap ]] && xmodmap ~/.Xmodmap`
+```
 
-`[[ -f ~/.Xresources ]] && xrdb -merge ~/.Xresources`
+> vim ~/.Xmodmap
 
-`[[ -f ~/.Xmodmap ]] && xmodmap ~/.Xmodmap`
-
-vim ~/.Xmodmap
-
-`keycode 66 = Control_L`
-
-`clear Lock`
-
-`add Control = Control_L`
+```
+keycode 66 = Control_L`
+clear Lock`
+add Control = Control_L`
+```
 
 xmodmap ~/.Xmodmap
 
@@ -228,4 +231,18 @@ systemctl enable NetworkManager
 
 systemctl start NetworkManager
 
+> rc.lua (awesome)
 
+```lua
+-- Autostart
+autorun = true
+autorunApps =
+{
+    "nm-applet"
+}
+if autorun then
+    for app = 1, #autorunApps do
+        awful.util.spawn(autorunApps[app])
+    end
+end
+```
