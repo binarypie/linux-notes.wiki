@@ -246,3 +246,5 @@ if autorun then
     end
 end
 ```
+
+pacman -S irssi
