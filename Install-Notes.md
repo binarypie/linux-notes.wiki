@@ -248,3 +248,5 @@ end
 ```
 
 pacman -S irssi
+
+pacman -S mpd ncmpcpp
