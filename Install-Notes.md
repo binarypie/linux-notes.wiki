@@ -58,7 +58,9 @@ modprobe efivars
 
 blkid
 
+```shell
 echo "root=UUID=$(blkid /dev/sda1 -o value -s UUID) ro rootfstype=ext4 add_efi_memmap initrd=\\EFI\\arch\\initramfs-arch.img" | iconv -f ascii -t ucs2 | efibootmgr -c -g -d /dev/sda -p 1 -L "Arch Linux" -l '\EFI\arch\vmlinuz-arch.efi' -@ -
+```
 
 passwd
 
@@ -250,3 +252,45 @@ end
 pacman -S irssi
 
 pacman -S mpd ncmpcpp
+
+vim  ~/.mpdconf
+
+```shell
+music_directory         "/home/binarypie/music"
+
+playlist_directory      "/home/binarypie/.mpd/playlists"
+
+db_file                 "/home/binarypie/.mpd/database"
+
+log_file                "/home/binarypie/.mpd/log"
+
+pid_file                "/home/binarypie/.mpd/pid"
+
+state_file              "/home/binarypie/.mpd/state"
+
+bind_to_address         "/home/binarypie/.mpd/socket"
+
+audio_output {
+
+    type                "alsa"
+
+    name                "HDA Intel PCH"
+
+    mixer_type          "software"
+
+}
+
+log_level               "default"
+
+gapless_mp3_playback    "yes"
+
+restore_paused          "no"
+
+auto_update             "yes"
+
+input {
+
+    plugin              "curl"
+
+}
+```
