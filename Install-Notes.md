@@ -368,3 +368,5 @@ statusbar_color = "cyan"
 
 active_column_color = "cyan"
 ```
+
+pacman -S ttf-droid
