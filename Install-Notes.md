@@ -153,9 +153,7 @@ pacman -S openssh
 
 ssh-keygen -t rsa -b 4048
 
-pacman -S gimp vlc shotwell inkscape
-
-pacman -S pulseaudio pulseaudio-alsa
+pacman -S gimp mplayer2 shotwell inkscape
 
 pacman -S xlockmore
 
