@@ -54,7 +54,7 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 
 > arch-chroot /mnt /bin/bash
 
-> pacman -S zsh vim wireless_tools wpa_supplicant wpa_actiond
+> pacman -S dosfstools zsh vim wireless_tools wpa_supplicant wpa_actiond dialog
 
 > vim /etc/locale.gen
 
@@ -70,7 +70,7 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 
 > mkdir /boot/efi/EFI/arch/
 
-> cp /boot/vmlinuz-linux /boot/efi/EFI/arch/vmlinux-arch.efi
+> cp /boot/vmlinuz-linux /boot/efi/EFI/arch/vmlinuz-arch.efi
 
 > cp /boot/initramfs-linux.img /boot/efi/EFI/arch/initramfs-arch.img
 
