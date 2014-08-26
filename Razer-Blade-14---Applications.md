@@ -1,0 +1,46 @@
+# AUR 
+`
+curl -O https://aur.archlinux.org/packages/au/aura-bin/aura-bin.tar.gz
+tar -xf aura-bin.tar.gz
+cd aura-bin
+makepkg -s
+pacman -U aura-bin-*.tar.xz
+`
+
+# X
+`
+pacman -S xorg-server xorg-server-devel xorg-server-utils
+` 
+
+# Login Manager
+`
+pacman -s slim
+systemctl enable slim.service
+`
+
+# Video Drivers
+`
+pacman -S nvidia opencl-nvidia
+`
+
+# Window Manager
+`
+pacman -S i3
+vim .xinitrc
+> exec i3
+`
+
+# Keyboard + Touchpad
+`
+pacman -S xbindkeys xf86-input-synaptics
+`
+
+# Source Control
+`
+pacman -S git mercurial svn
+`
+
+# Browsers
+`
+aura -A google-chrome google-chrome-beta
+`
