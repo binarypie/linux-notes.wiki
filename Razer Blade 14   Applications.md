@@ -10,39 +10,37 @@
 `pacman -U aura-bin-*.tar.xz`
 
 ### X
-`
-pacman -S xorg-server xorg-server-devel xorg-server-utils
-` 
+`pacman -S xorg-server xorg-server-devel xorg-server-utils` 
 
 ### Login Manager
-`
-pacman -s slim
-systemctl enable slim.service
-`
+`pacman -s slim`
+
+`systemctl enable slim.service`
 
 ### Video Drivers
-`
-pacman -S nvidia opencl-nvidia
-`
+`pacman -S nvidia opencl-nvidia`
 
 ### Window Manager
-`
-pacman -S i3
-vim .xinitrc
+`pacman -S i3`
+
+`vim .xinitrc`
+
 > exec i3
-`
 
 ### Keyboard + Touchpad
-`
-pacman -S xbindkeys xf86-input-synaptics
-`
+`pacman -S xbindkeys xf86-input-synaptics`
+
+### Sound
+`pacman -S alsa`
 
 ### Source Control
-`
-pacman -S git mercurial svn
-`
+`pacman -S git mercurial svn`
 
 ### Browsers
-`
-aura -A google-chrome google-chrome-beta
-`
+`aura -A google-chrome google-chrome-beta`
+
+### Fonts
+`pacman -S font-mathematica `
+
+`aura -A ttf-google-fonts-git ttf-ms-win8`
+
