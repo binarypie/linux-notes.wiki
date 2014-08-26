@@ -1,9 +1,15 @@
 ### AUR 
-`curl -O https://aur.archlinux.org/packages/au/aura-bin/aura-bin.tar.gz`
-`tar -xf aura-bin.tar.gz`
-`cd aura-bin`
-`makepkg -s`
-`pacman -U aura-bin-*.tar.xz`
+`
+curl -O https://aur.archlinux.org/packages/au/aura-bin/aura-bin.tar.gz
+
+tar -xf aura-bin.tar.gz
+
+cd aura-bin
+
+makepkg -s
+
+pacman -U aura-bin-*.tar.xz
+`
 
 ### X
 `
