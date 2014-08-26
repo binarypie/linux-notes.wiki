@@ -31,7 +31,10 @@
 `pacman -S xbindkeys xf86-input-synaptics`
 
 ### Sound
-`pacman -S alsa`
+`pacman -S `
+
+### Console
+`pacman -S urxvt`
 
 ### Source Control
 `pacman -S git mercurial svn`
@@ -44,3 +47,17 @@
 
 `aura -A ttf-google-fonts-git ttf-ms-win8`
 
+### Document Editor
+`pacman -A gvim`
+
+### Document Viewer
+`pacman -S zathura zathura-pdf-mupdf`
+
+### Image Manipulation
+`pacman -S gimp imagemagick`
+
+### Video Viewer
+`pacman -S `
+
+### Programming
+`pacman -S `
