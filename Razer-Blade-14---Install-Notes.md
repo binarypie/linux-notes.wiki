@@ -6,7 +6,7 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 * o
 ** y
 * n
-** 1
+** {enter}
 ** {enter}
 ** +512M
 ** ef00
@@ -18,19 +18,15 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 * w
 ** y
 
-> reboot
-
 2. Mount Disks
 
 > mkfs.fat -F32 /dev/sda1
 
-> mkfs.ext4 /dev/sda2
+> mkfs.btrfs -f /dev/sda2
 
 > mount /dev/sda2 /mnt
 
-> mkdir /mnt/boot/efi -p
-
-> mount /dev/sda1 /mnt/boot/efi
+> mount /dev/sda1 /mnt/boot
 
 3. WiFi
 
@@ -40,21 +36,18 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 
 > pacstrap /mnt/ base base-devel
 
-> pacman -Sy
-
-> pacman -S vim
-
 > genfstab -U -p /mnt >> /mnt/etc/fstab
 
-> vim /mnt/etc/fstab
+> nano /mnt/etc/fstab
 
 * Verify file is correct
+* Add mount options to btrfs: noatime,discard,ssd,autodefrag,compress=lzo,space_cache
 
 5. Configure Base System
 
 > arch-chroot /mnt /bin/bash
 
-> pacman -S dosfstools zsh vim wireless_tools wpa_supplicant wpa_actiond dialog
+> pacman -S dosfstools zsh vim wireless_tools wpa_supplicant wpa_actiond dialog efibootmgr
 
 > vim /etc/locale.gen
 
@@ -66,19 +59,7 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 
 > hwclock --systohc --utc
 
-> pacman -S efibootmgr
-
-> mkdir /boot/efi/EFI/arch/ -p
-
-> cp /boot/vmlinuz-linux /boot/efi/EFI/arch/vmlinuz-arch.efi
-
-> cp /boot/initramfs-linux.img /boot/efi/EFI/arch/initramfs-arch.img
-
-> cp /boot/initramfs-linux-fallback.img /boot/efi/EFI/arch/initramfs-arch-fallback.img
-
-> modprobe efivars
-
-> echo "root=UUID=$(blkid /dev/sda1 -o value -s UUID) ro rootfstype=ext4 add_efi_memmap initrd=\\\\EFI\\\\arch\\\\initramfs-arch.img" | iconv -f ascii -t ucs2 | efibootmgr -c -g -d /dev/sda -p 1 -L "Arch Linux" -l '\EFI\arch\vmlinuz-arch.efi' -@ -
+> efibootmgr -d /dev/sda -p 1 -c -L "Arch Linux" -l /vmlinuz-linux -u "root=/dev/sda2 rw initrd=/initramfs-linux.img"
 
 > passwd
 
@@ -86,11 +67,15 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 
 > passwd binarypie
 
+> export VISUAL=vim; visudo
+
+* binarypie ALL=(ALL)
+
 > exit
 
 5. Clean up and reboot into Arch
 
-> umount /mnt/boot/efi
+> umount /mnt/boot
 
 > umount /mnt
 
