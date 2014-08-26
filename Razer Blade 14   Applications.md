@@ -10,7 +10,7 @@
 `pacman -U aura-bin-*.tar.xz`
 
 ### X
-`pacman -S xorg-server xorg-server-devel xorg-server-utils` 
+`pacman -S xorg-server xorg-server-devel xorg-server-utils xorg-xinit` 
 
 ### Login Manager
 `pacman -s slim`
