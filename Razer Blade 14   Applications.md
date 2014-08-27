@@ -10,7 +10,7 @@
 `pacman -U aura-bin-*.tar.xz`
 
 ### X
-`pacman -S xorg-server xorg-server-devel xorg-server-utils xorg-xinit` 
+`pacman -S xorg-server xorg-server-devel xorg-server-utils xorg-xinit xorg-xrandr` 
 
 ### Login Manager
 `pacman -s slim`
@@ -18,13 +18,16 @@
 `systemctl enable slim.service`
 
 ### Video Drivers
-`pacman -S nvidia opencl-nvidia`
+`pacman -S xf86-video-modesetting dkms`
+`aura -A nvidia-utils-beta`
+`aura -A nvidia-beta-dkms`
 
 ### Window Manager
-`pacman -S i3`
+`pacman -S i3 conky`
 
 `vim .xinitrc`
 
+`aura -A dmenu2 
 > exec i3
 
 ### Keyboard + Touchpad
