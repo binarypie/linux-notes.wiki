@@ -68,7 +68,7 @@
 `vim /etc/X11/xorg.conf.d/50-synaptics.conf`
 
 ### Sound
-`pacman -S alsa-utils`
+`pacman -S alsa-utils alsa-plugins`
 
 ### Console
 `pacman -S urxvt urxvt-perls xclip xsel`
