@@ -42,7 +42,7 @@
 `aura -A nvidia-beta-dkms`
 
 ### Window Manager
-`pacman -S i3 conky`
+`pacman -S i3 conky bc`
 
 `vim .xinitrc`
 
