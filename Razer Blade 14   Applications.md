@@ -53,6 +53,14 @@
 
 `vim .xinitrc`
 
+    export LANG=en_US.UTF-8
+
+    if [ -f $HOME/.Xresources ]; then
+        xrdb -merge ~/.Xresources
+    fi
+
+    xbindkeys &
+
     exec i3
 
 ### Keyboard + Touchpad
