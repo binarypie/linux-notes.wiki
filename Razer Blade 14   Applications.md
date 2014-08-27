@@ -46,7 +46,8 @@
 
 `vim .xinitrc`
 
-`aura -A dmenu2 
+`aura -A dmenu2`
+
 > exec i3
 
 ### Keyboard + Touchpad
