@@ -37,7 +37,7 @@
 `pacman -S `
 
 ### Console
-`pacman -S urxvt`
+`pacman -S urxvt urxvt-perls`
 
 ### Source Control
 `pacman -S git mercurial svn`
