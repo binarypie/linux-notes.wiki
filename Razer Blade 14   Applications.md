@@ -73,6 +73,8 @@
 ### Console
 `pacman -S urxvt urxvt-perls xclip xsel`
 
+`aura -A urxvt-front-size-git`
+
 ### Source Control
 `pacman -S git mercurial svn`
 
