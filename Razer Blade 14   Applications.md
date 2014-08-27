@@ -48,7 +48,7 @@
 > EndSection
 
 ### Sound
-`pacman -S `
+`pacman -S alsa-utils`
 
 ### Console
 `pacman -S urxvt urxvt-perls`
