@@ -1,9 +1,9 @@
 ### AUR 
-> curl -O https://aur.archlinux.org/packages/au/aura-bin/aura-bin.tar.gz
+`curl -O https://aur.archlinux.org/packages/au/aura-bin/aura-bin.tar.gz`
 
-> tar -xf aura-bin.tar.gz
+`tar -xf aura-bin.tar.gz`
 
-> cd aura-bin
+`cd aura-bin`
 
 `makepkg -s`
 
@@ -14,17 +14,14 @@
 
 `sudo vim /etc/udev/rules.d/10-network.rules`
 
-> SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="{mac_add}", NAME="eth_lenovo"
-
-> SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="{mac_add}", NAME="wifi"
-
-> SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="{mac_add}", NAME="usb_htc"
-
-> SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="{mac_add}", NAME="eth_apple"
+    SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="{mac_add}", NAME="eth_lenovo"
+    SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="{mac_add}", NAME="wifi"
+    SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="{mac_add}", NAME="usb_htc"
+    SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="{mac_add}", NAME="eth_apple"
 
 `sudo vim /etc/netctl/interfaces/wifi`
 
-> DHCPClient='dhclient'
+    DHCPClient='dhclient'
 
 ### X
 `pacman -S xorg-server xorg-server-devel xorg-server-utils xorg-xinit xorg-xrandr` 
@@ -48,24 +45,32 @@
 
 `vim .xinitrc`
 
-> exec i3
+    exec i3
 
 ### Keyboard + Touchpad
 `pacman -S xbindkeys xf86-input-synaptics`
 
 `vim /etc/X11/xorg.conf.d/10-keyboard.conf`
 
-> Section "InputClass"
-
->   Identifier "system-keyboard"
-
->   MatchIsKeyboard "on"
-
->   Option "XkbOptions" "ctrl:nocaps"
-
-> EndSection
+    Section "InputClass"
+        Identifier "system-keyboard"
+        MatchIsKeyboard "on"
+        Option "XkbOptions" "ctrl:nocaps"
+    EndSection
 
 `vim /etc/X11/xorg.conf.d/50-synaptics.conf`
+
+    Section "InputClass"
+        Identifier "touchpad"
+        Driver "synaptics"
+        MatchIsTouchpad "on"
+        Option "TapButton1" "off"
+        Option "TapButton2" "off"
+        Option "TapButton3" "off"
+        Option "VertTwoFingerScroll" "on"
+        Option "HorizTwoFingerScroll" "on"
+        Option "PalmDetect" "1"
+    EndSection
 
 `vim .xbindkeysrc`
 
@@ -98,15 +103,15 @@
 
 `vim /etc/asound.conf`
 
-> pcm.!default {
->     type hw
->     card PCH
-> }
+    pcm.!default {
+        type hw
+        card PCH
+    }
 
-> ctl.!default {
->     type hw
->     card PCH
-> }
+    ctl.!default {
+        type hw
+        card PCH
+    }
 
 ### Console
 `pacman -S urxvt urxvt-perls xclip xsel`
@@ -137,7 +142,9 @@
 
 `vim ~/.zscreen/conf.sh`
 
-> export ZSCREEN_SCREENSHOT_DIR="$HOME/images/screenshots"
+    export ZSCREEN_SCREENSHOT_DIR="$HOME/images/screenshots"
+    export ZSCREEN_FILEFMT="screenshot_%Y-%m-%d-%H%M%S_$wx$h.png"
+    export ZSCREEN_ALWAYS_UPLOAD="false"
 
 ### Video Viewer
 `pacman -S `
