@@ -35,6 +35,13 @@
 ### Keyboard + Touchpad
 `pacman -S xbindkeys xf86-input-synaptics`
 
+`vim /etc/X11/x.org.conf.d/10-keyboard.conf`
+> Section "InputClass"
+>   Identifier "system-keyboard"
+>   MatchIsKeyboard "on"
+>   Option "XkbOptions" "ctrl:nocaps"
+> EndSection
+
 ### Sound
 `pacman -S `
 
