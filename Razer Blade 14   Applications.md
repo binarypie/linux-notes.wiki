@@ -70,6 +70,18 @@
 ### Sound
 `pacman -S alsa-utils alsa-plugins`
 
+`vim /etc/asound.conf`
+
+> pcm.!default {
+>     type hw
+>     card PCH
+> }
+
+> ctl.!default {
+>     type hw
+>     card PCH
+> }
+
 ### Console
 `pacman -S urxvt urxvt-perls xclip xsel`
 
