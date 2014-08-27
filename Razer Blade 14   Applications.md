@@ -22,6 +22,10 @@
 
 > SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="{mac_add}", NAME="eth_apple"
 
+`sudo vim /etc/netctl/interfaces/wifi`
+
+> DHCPClient='dhclient'
+
 ### X
 `pacman -S xorg-server xorg-server-devel xorg-server-utils xorg-xinit xorg-xrandr` 
 
