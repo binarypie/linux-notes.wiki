@@ -19,7 +19,9 @@
 
 ### Video Drivers
 `pacman -S xf86-video-modesetting dkms`
+
 `aura -A nvidia-utils-beta`
+
 `aura -A nvidia-beta-dkms`
 
 ### Window Manager
