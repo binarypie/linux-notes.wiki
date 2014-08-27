@@ -69,51 +69,29 @@
 
 `vim .xbindkeysrc`
 
-> "amixer -q set Master toggle"
-
->     XF86AudioMute
-
-> "amixer -q set Master 5-"
-
->     XF86AudioLowerVolume
-
-> "amixer -q set Master 5+"
-
->     XF86AudioRaiseVolume
-
-> "xrandr --auto"
-
->     m:0x40 + c:133
-
->     Mod4 + Super_L
-
-> ""
-
->     XF86AudioPrev
-
-> ""
-
->     XF86AudioPlay
-
-> ""
-
->     XF86AudioNext
-
-> "xbacklight -dec 10"
-
->     XF86MonBrightnessDown
-
-> "xbacklight -inc 10"
-
->     XF86MonBrightnessUp
-
-> "zscreen"
-
->     Print
-
-> "i3lock -c 000000"
-
->     Mod4 + Print
+    "amixer -q set Master toggle"
+        XF86AudioMute
+    "amixer -q set Master 5-"
+        XF86AudioLowerVolume
+    "amixer -q set Master 5+"
+        XF86AudioRaiseVolume
+    "xrandr --auto"
+        m:0x40 + c:133
+        Mod4 + Super_L
+    ""
+        XF86AudioPrev
+    ""
+        XF86AudioPlay
+    ""
+        XF86AudioNext
+    "xbacklight -dec 10"
+        XF86MonBrightnessDown
+    "xbacklight -inc 10"
+        XF86MonBrightnessUp
+    "zscreen"
+        Print
+    "i3lock -c 000000"
+        Mod4 + Print
 
 ### Sound
 `pacman -S alsa-utils alsa-plugins`
