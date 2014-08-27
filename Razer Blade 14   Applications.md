@@ -38,6 +38,14 @@
 
 `aura -A nvidia-beta-dkms`
 
+`vim /etc/X11/xorg.conf.d/20-nvidia.conf`
+
+    Section "Device"
+        Identifier "Default Nvidia Device"
+        Option "NoLogo" "True"
+        Option "Backlight" "intel_backlight"
+    EndSection
+
 ### Window Manager
 `pacman -S i3 conky bc`
 
