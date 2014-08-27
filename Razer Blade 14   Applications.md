@@ -80,7 +80,7 @@
 `aura -A google-chrome google-chrome-beta`
 
 ### Fonts
-`pacman -S font-mathematica `
+`pacman -S font-mathematica`
 
 `aura -A ttf-google-fonts-git ttf-ms-win8`
 
