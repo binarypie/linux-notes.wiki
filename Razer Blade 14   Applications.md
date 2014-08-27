@@ -35,7 +35,7 @@
 ### Keyboard + Touchpad
 `pacman -S xbindkeys xf86-input-synaptics`
 
-`vim /etc/X11/x.org.conf.d/10-keyboard.conf`
+`vim /etc/X11/xorg.conf.d/10-keyboard.conf`
 
 > Section "InputClass"
 
@@ -46,6 +46,8 @@
 >   Option "XkbOptions" "ctrl:nocaps"
 
 > EndSection
+
+`vim /etc/X11/xorg.conf.d/50-synaptics.conf`
 
 ### Sound
 `pacman -S alsa-utils`
