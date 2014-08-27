@@ -43,7 +43,7 @@
     Section "Device"
         Identifier "Default Nvidia Device"
         Option "NoLogo" "True"
-        Option "Backlight" "intel_backlight"
+        Option "RegistryDwords" "EnableBrightnessControl=1"
     EndSection
 
 ### Window Manager
