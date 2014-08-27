@@ -84,7 +84,7 @@
 `aura -A ttf-google-fonts-git ttf-ms-win8`
 
 ### Document Editor
-`pacman -A gvim`
+`pacman -S gvim`
 
 ### Document Viewer
 `pacman -S zathura zathura-pdf-mupdf`
