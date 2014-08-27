@@ -1,5 +1,6 @@
 ### MultiArch
 `vim /etc/pacman.conf`
+
     Remove # on 
     [multilib]
     Include = /etc/pacman.d/mirrorlist
