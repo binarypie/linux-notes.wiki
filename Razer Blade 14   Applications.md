@@ -53,7 +53,7 @@
 `pacman -S alsa-utils`
 
 ### Console
-`pacman -S urxvt urxvt-perls`
+`pacman -S urxvt urxvt-perls xclip xsel`
 
 ### Source Control
 `pacman -S git mercurial svn`
