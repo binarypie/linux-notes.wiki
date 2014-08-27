@@ -15,12 +15,12 @@
 `sudo vim /etc/udev/rules.d/10-network.rules`
 
 > SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="{mac_add}", NAME="eth_lenovo"
+
 > SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="{mac_add}", NAME="wifi"
+
 > SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="{mac_add}", NAME="usb_htc"
+
 > SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="{mac_add}", NAME="eth_apple"
-
-
-
 
 ### X
 `pacman -S xorg-server xorg-server-devel xorg-server-utils xorg-xinit xorg-xrandr` 
