@@ -44,9 +44,9 @@
 ### Window Manager
 `pacman -S i3 conky bc`
 
-`vim .xinitrc`
-
 `aura -A dmenu2`
+
+`vim .xinitrc`
 
 > exec i3
 
