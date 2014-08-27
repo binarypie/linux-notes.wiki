@@ -1,3 +1,9 @@
+### MultiArch
+`vim /etc/pacman.conf`
+    Remove # on 
+    [multilib]
+    Include = /etc/pacman.d/mirrorlist
+
 ### AUR 
 `curl -O https://aur.archlinux.org/packages/au/aura-bin/aura-bin.tar.gz`
 
