@@ -1,10 +1,11 @@
 This guide assumes you've already created a working boot medium (usb, cd, etc..).
 
-1. Partition
+### Partition
 
-> gdisk /dev/sda
+`gdisk /dev/sda`
+
 * o
-** y
+  * y
 * n
 ** {enter}
 ** {enter}
