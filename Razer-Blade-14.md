@@ -120,7 +120,7 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 `pacman -S xorg-server xorg-server-devel xorg-server-utils xorg-xinit xorg-xrandr` 
 
 ### Login Manager
-`pacman -s slim`
+`pacman -s slim archlinux-themes-slim`
 
 `vim /etc/slimlock.conf`
 
@@ -131,6 +131,7 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 
 `vim /etc/slim.conf`
 
+    current_theme                   archlinux-simplyblack
     hidecursor                      true
     #welcome_msg
     daemon                          yes
