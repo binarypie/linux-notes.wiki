@@ -323,7 +323,7 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
     export ZSCREEN_ALWAYS_UPLOAD="false"
 
 ### Videos
-`pacman -S `
+`pacman -S mplayer`
 
 ### Programming
 
