@@ -55,6 +55,19 @@
 
 `vim /etc/X11/xorg.conf.d/20-nvidia.conf`
 
+    Section "Device"
+        Identifier "Intel Graphics"
+        Driver "intel"
+        Option "AccelMEthod" "sna"
+        Option "TearFree" "true"
+        BusID "PCI:0:2:0"
+    EndSection
+
+    Section "Device"
+        Identifier "Nvidia"
+        Driver "nvidia"
+        BusID "PCI:1:0:0"
+    EndSection
 `vim /etc/systemd/system/nvidia-enable.service`
 
     [Unit]
