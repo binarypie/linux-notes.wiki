@@ -122,6 +122,21 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 ### Login Manager
 `pacman -s slim`
 
+`vim /etc/slimlock.conf`
+
+    passwd_feedback_msg             
+    passwd_feedback_capslock        
+    show_username                   0
+    tty_lock                        1
+
+`vim /etc/slim.conf`
+
+    hidecursor                      true
+    #welcome_msg
+    daemon                          yes
+    #sessiondir
+    #screenshot_cmd
+
 `systemctl enable slim.service`
 
 ### Video Drivers
