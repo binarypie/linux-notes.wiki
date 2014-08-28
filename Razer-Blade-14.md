@@ -253,9 +253,6 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
         card PCH
     }
 
-### Bluetooth
-`pacman -S blueman`
-
 ### Console
 `pacman -S urxvt urxvt-perls xclip xsel`
 
@@ -297,9 +294,9 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
     fi
 
 ### Fonts
-`pacman -S font-mathematica`
+`pacman -S font-mathematica adobe-source-code-pro-fonts adobe-source-sans-pro-fonts`
 
-`aura -A ttf-google-fonts-git ttf-ms-win8 adobe-source-code-pro-fonts adobe-source-sans-pro-fonts`
+`aura -A ttf-google-fonts-git ttf-ms-win8`
 
 ### Utilities
 `pacman -S mc rdesktop wine wine-tricks nmap ntop wireshark-cli`
