@@ -19,65 +19,67 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 * w
  * y
 
-2. Mount Disks
+### Mount Disks
 
-> mkfs.fat -F32 /dev/sda1
+`mkfs.fat -F32 /dev/sda1`
 
-> mkfs.btrfs -f /dev/sda2
+`mkfs.btrfs -f /dev/sda2`
 
-> mount /dev/sda2 /mnt
+`mount /dev/sda2 /mnt`
 
-> mount /dev/sda1 /mnt/boot
+`mount /dev/sda1 /mnt/boot`
 
-3. WiFi
+### WiFi
 
-> wifi-menu
+`wifi-menu`
 
-4. Setup Base
+### Setup Base
 
-> pacstrap /mnt/ base base-devel
+`pacstrap /mnt/ base base-devel`
 
-> genfstab -U -p /mnt >> /mnt/etc/fstab
+`genfstab -U -p /mnt >> /mnt/etc/fstab`
 
-> nano /mnt/etc/fstab
+`nano /mnt/etc/fstab`
 
-* Verify file is correct
-* Add mount options to btrfs: noatime,discard,ssd,autodefrag,compress=lzo,space_cache
+    Verify file is correct
+    Add mount options to btrfs:
+    noatime,discard,ssd,autodefrag,compress=lzo,space_cache
 
-5. Configure Base System
 
-> arch-chroot /mnt /bin/bash
+### Configure Base System
 
-> pacman -S dosfstools zsh vim wireless_tools wpa_supplicant wpa_actiond dialog efibootmgr
+`arch-chroot /mnt /bin/bash`
 
-> vim /etc/locale.gen
+`pacman -S dosfstools zsh vim wireless_tools wpa_supplicant wpa_actiond dialog efibootmgr`
 
-* Un comment en_US.UTF-8 UTF-8
+`vim /etc/locale.gen`
 
-> locale-gen
+    Uncomment: en_US.UTF-8 UTF-8
 
-> ln -s /usr/share/zoneinfo/America/Los_Angeles /etc/localtime
+`locale-gen`
 
-> hwclock --systohc --utc
+`ln -s /usr/share/zoneinfo/America/Los_Angeles /etc/localtime`
 
-> efibootmgr -d /dev/sda -p 1 -c -L "Arch Linux" -l /vmlinuz-linux -u "root=/dev/sda2 rw initrd=/initramfs-linux.img"
+`hwclock --systohc --utc`
 
-> passwd
+`efibootmgr -d /dev/sda -p 1 -c -L "Arch Linux" -l /vmlinuz-linux -u "root=/dev/sda2 rw initrd=/initramfs-linux.img"`
 
-> useradd -m -g users -G wheel -s /bin/zsh binarypie
+`passwd`
 
-> passwd binarypie
+`useradd -m -g users -G wheel -s /bin/zsh binarypie`
 
-> export VISUAL=vim; visudo
+`passwd binarypie`
 
-* binarypie ALL=(ALL)
+`export VISUAL=vim; visudo`
 
-> exit
+    binarypie ALL=(ALL)
 
-5. Clean up and reboot into Arch
+`exit`
 
-> umount /mnt/boot
+### Clean up and reboot into Arch
 
-> umount /mnt
+`umount /mnt/boot`
 
-> reboot
+`umount /mnt`
+
+`reboot`
