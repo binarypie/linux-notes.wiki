@@ -167,32 +167,62 @@
         card PCH
     }
 
+### Bluetooth
+`pacman -S blueman`
+
 ### Console
 `pacman -S urxvt urxvt-perls xclip xsel`
 
 `aura -A urxvt-front-size-git`
 
+`vim .zshrc`
+
+    export LANG=en_US.UTF-8
+    export TERM=screen-256color-bce
+    export EDITOR=/usr/bin/vim
+    export VISUAL=/usr/bin/vim
+    export XDG_CONFIG_HOME="~/.config"
+
+    # Zsh
+    export ZSH=$HOME/code/zshpie
+    export ZSH_THEME="binarypie"
+    source $ZSH/zshrc
+
+    # Local Bin
+    export PATH=$HOME/bin:$PATH
+
 ### Source Control
 `pacman -S git mercurial svn`
+
+`vim .zshrc`
+
+    # Git
+    export PATH=$HOME/code/gitpie/bin:$PATH
 
 ### Browsers
 `pacman -S firefox`
 
 `aura -A google-chrome google-chrome-beta`
 
+`vim .zshrc`
+
+    if [ -n "$DISPLAY" ]; then
+        export BROWSER=google-chrome-stable
+    fi
+
 ### Fonts
 `pacman -S font-mathematica`
 
-`aura -A ttf-google-fonts-git ttf-ms-win8`
+`aura -A ttf-google-fonts-git ttf-ms-win8 adobe-source-code-pro-fonts adobe-source-sans-pro-fonts`
 
-### Document Editor
-`pacman -S gvim`
+### Utilities
+`pacman -S mc rdesktop wine wine-tricks nmap ntop wireshark-cli`
 
-### Document Viewer
-`pacman -S zathura zathura-pdf-mupdf`
+### Documents
+`pacman -S gvim zathura zathura-pdf-mupdf`
 
-### Image Manipulation
-`pacman -S gimp imagemagick`
+### Images
+`pacman -S gimp imagemagick feh`
 
 `aura -A zscreen`
 
@@ -202,8 +232,29 @@
     export ZSCREEN_FILEFMT="screenshot_%Y-%m-%d-%H%M%S_$wx$h.png"
     export ZSCREEN_ALWAYS_UPLOAD="false"
 
-### Video Viewer
+### Videos
 `pacman -S `
 
 ### Programming
-`pacman -S `
+
+`pacman -S android-tools android-udev jdk8-openjdk openjdk8-doc go mariadb docker nodejs`
+
+`aura -A android-sdk android-sdk-platform-tools android-sdk-build-tools`
+
+`vim .zshrc`
+
+    # Go
+    export GOPATH=$HOME/code/go
+    export PATH=$PATH:$GOPATH/bin
+
+    # Gradel
+    export GRADLE_HOME=$HOME/bin/gradle
+    export PATH=$PATH:$GRADLE_HOME/bin
+
+    # Google Cloud
+    export CLOUDSDK_PYTHON="/usr/bin/python2"
+    export CLOUDSDK_HOME=$HOME/bin/google-cloud-sdk
+    export PATH=$PATH:$CLOUDSDK_HOME/bin
+
+    # Java
+    export JAVA_HOME="/usr/lib/jvm/java-default-runtime"
