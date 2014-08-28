@@ -41,17 +41,19 @@
 ### Video Drivers
 `pacman -S xf86-video-modesetting dkms`
 
-`aura -A nvidia-utils-beta`
+`aura -A nvidia-utils-beta lib32-nvidia-utils-beta`
 
 `aura -A nvidia-beta-dkms`
 
-`vim /etc/X11/xorg.conf.d/20-nvidia.conf`
+`pacman -S intel-dri xf86-video-intel bumblebee lib32-nvidia-utils lib32-intel-dri primus lib32-primus`
 
-    Section "Device"
-        Identifier "Default Nvidia Device"
-        Option "NoLogo" "True"
-        Option "RegistryDwords" "EnableBrightnessControl=1"
-    EndSection
+`groupadd binarypie bumblebee`
+
+`systemctl enable bumblebeed`
+
+`aura -A bbswitch-dkms`
+
+`vim /etc/X11/xorg.conf.d/20-nvidia.conf`
 
 ### Window Manager
 `pacman -S i3 conky bc`
