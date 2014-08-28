@@ -189,7 +189,7 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 ### Window Manager
 `pacman -S i3 conky bc`
 
-`aura -A dmenu2`
+`aura -A dmenu2 conky-nvidia`
 
 `vim .xinitrc`
 
