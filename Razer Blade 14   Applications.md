@@ -176,6 +176,8 @@
 `pacman -S git mercurial svn`
 
 ### Browsers
+`pacman -S firefox`
+
 `aura -A google-chrome google-chrome-beta`
 
 ### Fonts
