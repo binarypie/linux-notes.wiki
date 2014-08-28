@@ -235,7 +235,7 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
         XF86MonBrightnessUp
     "zscreen"
         Print
-    "i3lock -c 000000"
+    "slimlock"
         Mod4 + Print
 
 ### Sound
@@ -348,3 +348,28 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 
     # Java
     export JAVA_HOME="/usr/lib/jvm/java-default-runtime"
+
+### Power Management
+
+`vim /etc/systemd/logind.conf`
+
+    # Lid detection is currently buggy
+    HandleLidSwitch=ignore
+
+`vim /etc/systemd/system/lock-on-sleep@.service`
+
+    [Unit]
+    Description=Lock user X session on suspend
+    Before=sleep.target
+
+    [Service]
+    User=%I
+    Environment=DISPLAY=:0
+    ExecStart=/usr/bin/slimlock
+
+    [Install]
+    WantedBy=sleep.target
+
+`systemctl daemon-reload`
+
+`systemctl enable lock-on-sleep@binarypie`
