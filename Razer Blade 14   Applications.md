@@ -55,6 +55,19 @@
 
 `vim /etc/X11/xorg.conf.d/20-nvidia.conf`
 
+`vim /etc/systemd/system/nvidia-enable.service`
+
+    [Unit]
+    Description=Enable NVIDIA card
+    DefaultDependencies=no
+    
+    [Service]
+    Type=oneshot
+    ExecStart=/bin/sh -c 'echo ON > /proc/acpi/bbswitch'
+    
+    [Install]
+    WantedBy=shutdown.target
+
 ### Window Manager
 `pacman -S i3 conky bc`
 
