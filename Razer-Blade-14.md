@@ -187,9 +187,9 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 `systemctl enable nvidia-enable`
 
 ### Window Manager
-`pacman -S i3 bc`
+`pacman -S i3 bc conky`
 
-`aura -A dmenu2 conky-nvidia`
+`aura -A dmenu2`
 
 `vim .xinitrc`
 
