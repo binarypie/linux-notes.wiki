@@ -299,7 +299,9 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 `aura -A ttf-google-fonts-git ttf-ms-win8`
 
 ### Utilities
-`pacman -S mc rdesktop wine wine-tricks nmap ntop wireshark-cli`
+`pacman -S mc rdesktop wine wine-tricks nmap ntop wireshark-cli aspell`
+
+`sudo gpasswd -a binarypie wireshark`
 
 ### Documents
 `pacman -S gvim zathura zathura-pdf-mupdf`
