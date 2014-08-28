@@ -294,7 +294,7 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
     fi
 
 ### Fonts
-`pacman -S font-mathematica adobe-source-code-pro-fonts adobe-source-sans-pro-fonts`
+`pacman -S font-mathematica`
 
 `aura -A ttf-google-fonts-git ttf-ms-win8`
 
