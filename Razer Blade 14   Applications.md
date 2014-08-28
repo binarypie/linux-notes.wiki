@@ -68,6 +68,7 @@
         Driver "nvidia"
         BusID "PCI:1:0:0"
     EndSection
+
 `vim /etc/systemd/system/nvidia-enable.service`
 
     [Unit]
@@ -80,6 +81,8 @@
     
     [Install]
     WantedBy=shutdown.target
+
+`systemctl enable nvidia-enable`
 
 ### Window Manager
 `pacman -S i3 conky bc`
