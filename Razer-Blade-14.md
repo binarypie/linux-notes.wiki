@@ -239,7 +239,7 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
         Mod4 + Print
 
 ### Sound
-`pacman -S alsa-utils alsa-plugins`
+`pacman -S alsa-utils alsa-plugins lib32-alsa-plugins`
 
 `vim /etc/asound.conf`
 
