@@ -5,19 +5,19 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 `gdisk /dev/sda`
 
 * o
-  * y
+ * y
 * n
-** {enter}
-** {enter}
-** +512M
-** ef00
+ * {enter}
+ * {enter}
+ * +512M
+ * ef00
 * n
-** 2
-** {enter}
-** {enter}
-** 8e00
+ * 2
+ * {enter}
+ * {enter}
+ * 8e00
 * w
-** y
+ * y
 
 2. Mount Disks
 
