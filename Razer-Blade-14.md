@@ -204,12 +204,12 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
         Identifier "touchpad"
         Driver "synaptics"
         MatchIsTouchpad "on"
-        Option "TapButton1" "off"
-        Option "TapButton2" "off"
-        Option "TapButton3" "off"
-        Option "VertTwoFingerScroll" "on"
-        Option "HorizTwoFingerScroll" "on"
-        Option "PalmDetect" "1"
+            Option "TapButton1" "off"
+            Option "TapButton2" "off"
+            Option "TapButton3" "off"
+            Option "VertTwoFingerScroll" "on"
+            Option "HorizTwoFingerScroll" "on"
+            Option "PalmDetect" "1"
     EndSection
 
 `vim .xbindkeysrc`
@@ -251,6 +251,11 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
     ctl.!default {
         type hw
         card PCH
+    }
+
+    pcm.dsp {
+        type plug
+        slave.pcm "dmix"
     }
 
 ### Console
