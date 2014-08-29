@@ -389,3 +389,19 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 `systemctl daemon-reload`
 
 `systemctl enable lock-on-sleep@binarypie`
+
+### Touchscreen
+
+`pacman -S xf86-input-evdev`
+
+`aura -A xinput_calibrator`
+
+`xinput_calibrator`
+
+`vim /etc/X11/xorg.conf.d/99-calibration.conf`
+
+    Section "InputClass"
+        Identifier "calibration"
+        MatchProduct "ELAN Touchscreen"
+        Option "Calibration" "17 3965 -24 2256"
+    EndSection
