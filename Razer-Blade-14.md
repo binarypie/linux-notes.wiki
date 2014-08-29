@@ -343,9 +343,11 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 
 ### Programming
 
-`pacman -S android-tools android-udev jdk8-openjdk openjdk8-doc go mariadb docker nodejs btrfs-progs`
+`pacman -S android-tools android-udev jdk7-openjdk openjdk7-doc jdk8-openjdk openjdk8-doc go mariadb docker nodejs btrfs-progs`
 
 `aura -A android-sdk android-sdk-platform-tools android-sdk-build-tools`
+
+`archlinux-java set 'java-7-openjdk/jre'
 
 `vim .zshrc`
 
