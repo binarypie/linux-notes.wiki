@@ -263,6 +263,8 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
         Print
     "slimlock"
         Mod4 + Print
+    "systemctl suspend"
+        Mod4 + XF86AudioMute
 
 ### Sound
 `pacman -S alsa-utils alsa-plugins lib32-alsa-plugins`
