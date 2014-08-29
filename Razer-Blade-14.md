@@ -396,7 +396,7 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 
 `xinput_calibrator`
 
-`vim /etc/X11/xorg.conf.d/99-calibration.conf`
+`vim /etc/X11/xorg.conf.d/99-touchscreen.conf`
 
     Section "InputClass"
         Identifier "touchscreen"
