@@ -220,12 +220,15 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
         Identifier "touchpad"
         Driver "synaptics"
         MatchIsTouchpad "on"
-            Option "TapButton1" "off"
-            Option "TapButton2" "off"
-            Option "TapButton3" "off"
+        MatchDevicePath "/dev/input/by-id/usb-Razer_Razer_Blade-event-mouse"
+            Option "TapButton1" "1"
+            Option "TapButton2" "2"
+            Option "TapButton3" "3"
             Option "VertTwoFingerScroll" "on"
             Option "HorizTwoFingerScroll" "on"
             Option "PalmDetect" "1"
+            Option "PalmMinWidth" "5"
+            Option "PalmMinZ" "100"
     EndSection
 
 `vim .xbindkeysrc`
