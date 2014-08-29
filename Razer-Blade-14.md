@@ -267,29 +267,10 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 ### Sound
 `pacman -S alsa-utils alsa-plugins lib32-alsa-plugins`
 
-`vim /etc/asound.conf`
+`vim /etc/modprobe.d/sound.conf`
 
-    pcm.!default {
-      type hw
-      card PCH
-    }
-
-    ctl.!default {
-      type hw
-      card PCH
-    }
-
-    pcm.dmixer {
-        type dmix
-        ipc_key 1024
-        ipc_key_add_uid 0
-        ipc_perm 0660
-    }
-
-    pcm.dsp {
-        type plug
-        slave.pcm "dmix"
-    }
+    options snd-hda-intel power_save=0 index=0 model=auto vid=8086 pid=8c20
+    options snd-hda-intel index=1 model=auto vid=8086 pid=0c0c
 
 ### Console
 `pacman -S urxvt urxvt-perls xclip xsel`
