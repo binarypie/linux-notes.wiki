@@ -258,24 +258,10 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
         Mod4 + Print
 
 ### Sound
-`pacman -S alsa-utils alsa-plugins lib32-alsa-plugins`
+`pacman -S alsa-utils alsa-plugins lib32-alsa-plugins pulseaudio pulseaudio-alsa lib32-libpulse`
 
 `vim /etc/asound.conf`
 
-    pcm.!default {
-        type hw
-        card PCH
-    }
-
-    ctl.!default {
-        type hw
-        card PCH
-    }
-
-    pcm.dsp {
-        type plug
-        slave.pcm "dmix"
-    }
 
 ### Console
 `pacman -S urxvt urxvt-perls xclip xsel`
