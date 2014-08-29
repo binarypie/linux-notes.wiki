@@ -401,7 +401,8 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 `vim /etc/X11/xorg.conf.d/99-calibration.conf`
 
     Section "InputClass"
-        Identifier "calibration"
+        Identifier "touchscreen"
         MatchProduct "ELAN Touchscreen"
+        Option "EmulateWheel" "1"
         Option "Calibration" "17 3965 -24 2256"
     EndSection
