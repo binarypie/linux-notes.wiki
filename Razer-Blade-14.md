@@ -91,6 +91,13 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
     [multilib]
     Include = /etc/pacman.d/mirrorlist
 
+### Reflector
+`pacman -S reflector`
+
+`cp -vf /etc/pacman.d/mirrorlist /etc/pacman.d/mirrorlist.backup`
+
+`reflector --protocol http --latest 30 --number 20 --sort rate --save /etc/pacman.d/mirrorlist` 
+
 ### AUR 
 `curl -O https://aur.archlinux.org/packages/au/aura-bin/aura-bin.tar.gz`
 
