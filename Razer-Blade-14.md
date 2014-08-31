@@ -389,10 +389,10 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 ### Fonts
 `pacman -S font-mathematica`
 
-`aura -A ttf-google-fonts-git ttf-ms-win8`
+`aura -A ttf-google-fonts-git`
 
 ### Utilities
-`pacman -S mc rdesktop wine wine-tricks nmap ntop wireshark-cli aspell`
+`pacman -S mc rdesktop wine wine-tricks nmap ntop wireshark-cli aspell lxapperance`
 
 `sudo gpasswd -a binarypie wireshark`
 
