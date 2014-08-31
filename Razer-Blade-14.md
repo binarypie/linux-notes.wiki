@@ -274,7 +274,7 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
     options snd-hda-intel power_save=0 index=0 model=auto vid=8086 pid=8c20
     options snd-hda-intel index=1 model=auto vid=8086 pid=0c0c
 
-### Console
+### Terminal
 `pacman -S urxvt urxvt-perls xclip xsel`
 
 `aura -A urxvt-front-size-git`
@@ -294,6 +294,78 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 
     # Local Bin
     export PATH=$HOME/bin:$PATH
+
+`vim .Xresources`
+
+    ! Terminal
+    *.background:   #000000
+    *.foreground:   #e6e6e6
+    *.cursorColor:  #ffaa3e
+    *.cursorColor2: #585858
+
+    ! Black
+    *.color0: #0d1926
+    *.color8: #585858
+
+    ! Red
+    *.color1: #c0392b
+    *.color9: #e74c3c
+
+    ! Green
+    *.color2: #3aaf75
+    *.color10: #72d5a3
+
+    ! Yellow
+    *.color3: #ffaa3e
+    *.color11: #efdd6f
+
+    ! Blue
+    *.color4: #2980b9
+    *.color12: #3498db
+
+    ! Magenta
+    *.color5: #8e44ad
+    *.color13: #9b59b6
+
+    ! Cyan
+    *.color6: #00afff
+    *.color14: #4DC5DC
+
+    ! White
+    *.color7: #b3b3b3
+    *.color15: #e6e6e6
+
+    ! Font
+    URxvt*font: xft:Source Code Pro:style=regular:pixelsize=16
+    URxvt*boldFont: xft:Source Code Pro:style=semibold:pixelsize=16
+
+    ! Options
+    URxvt.scrollBar: false
+    URxvt.iso14755: false
+    URxvt.iso14755_52: false
+
+    ! Xft settings ---------------------------------------------------------------
+    Xft.antialias:  true
+    Xft.rgba:       rgb
+    Xft.hinting:    true
+    Xft.hintstyle:  hintslight
+
+    ! URxvt
+    URxvt.selection-to-clipboard: true
+    URxvt.clipboard.autocopy: true
+    URxvt.url-select.launcher:  google-chrome-beta
+    URxvt.url-select.underline: true
+    URxvt.perl-ext: default,url-select,keyboard-select
+    URxvt.keysym.M-u: perl:url-select:select_next
+    URxvt.keysym.M-Escape: perl:keyboard-select:activate
+    URxvt.keysym.M-s: perl:keyboard-select:search
+
+    ! Dynamic Font Size
+    URxvt.perl-ext-common: font-size
+    URxvt.keysym.C-k: perl:font-size:incglobal
+    URxvt.keysym.C-j: perl:font-size:decglobal
+
+`xrdb merge .Xresources
 
 ### Source Control
 `pacman -S git mercurial svn`
