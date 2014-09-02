@@ -441,6 +441,17 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 
 ### Power Management
 
+`pacman -S acpi`
+
+`vim /etc/modules-load.d/acpi.conf`
+
+    ac
+    battery
+    bbswitch
+    processor
+    thermal
+    video
+
 `vim /etc/systemd/logind.conf`
 
     # Lid detection is currently buggy
