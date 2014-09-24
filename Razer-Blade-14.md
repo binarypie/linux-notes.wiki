@@ -148,8 +148,11 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 `systemctl enable slim.service`
 
 ### Video Drivers
-`pacman -S xf86-video-modesetting dkms`
 
+When upgrading simply uninstall everything and the reinstall everything.
+
+`pacman -S xf86-video-modesetting dkms`
+su
 `aura -A nvidia-utils-beta lib32-nvidia-utils-beta`
 
 `aura -A nvidia-beta-dkms`
@@ -175,6 +178,7 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
     Section "Device"
         Identifier "Nvidia"
         Driver "nvidia"
+        Option "NoLogo" "True"
         BusID "PCI:1:0:0"
     EndSection
 
