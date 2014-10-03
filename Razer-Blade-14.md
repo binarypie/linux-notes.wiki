@@ -508,12 +508,14 @@ su
 
     if (xrandr | grep "$EXT disconnected"); then
         xrandr --output $EXT --off --output $IN --auto
+        xrandr --output $EXT --primary
     else
         xrandr --output $IN --off --output $EXT --auto
+        xrandr --output $IN --primary
     fi
 
     feh --bg-fill /home/binarypie/images/wallpaper/current.png
 
 `vim .xinitrc`
 
-    srandrd /home/binarypie/.screenlayout/detect.sh
+    sh /home/binarypie/.screenlayout/detect.sh
