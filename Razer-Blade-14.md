@@ -495,3 +495,25 @@ su
         Option "EmulateWheel" "1"
         Option "Calibration" "17 3965 -24 2256"
     EndSection
+
+### Monitor Detection
+
+`aura -A srandrd`
+
+`vim .screenlayout/detect.sh`
+    #!/bin/bash
+
+    IN="eDP1"
+    EXT="HDMI1"
+
+    if (xrandr | grep "$EXT disconnected"); then
+        xrandr --output $EXT --off --output $IN --auto
+    else
+        xrandr --output $IN --off --output $EXT --auto
+    fi
+
+    feh --bg-fill /home/binarypie/images/wallpaper/current.png
+
+`vim .xinitrc`
+
+    srandrd /home/binarypie/.screenlayout/detect.sh
