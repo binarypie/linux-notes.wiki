@@ -501,6 +501,7 @@ su
 `aura -A srandrd`
 
 `vim .screenlayout/detect.sh`
+    
     #!/bin/bash
 
     IN="eDP1"
