@@ -126,27 +126,6 @@ This guide assumes you've already created a working boot medium (usb, cd, etc..)
 ### X
 `pacman -S xorg-server xorg-server-devel xorg-server-utils xorg-xinit xorg-xrandr` 
 
-### Login Manager
-`pacman -s slim archlinux-themes-slim`
-
-`vim /etc/slimlock.conf`
-
-    passwd_feedback_msg             
-    passwd_feedback_capslock        
-    show_username                   0
-    tty_lock                        1
-
-`vim /etc/slim.conf`
-
-    current_theme                   archlinux-simplyblack
-    hidecursor                      true
-    #welcome_msg
-    daemon                          yes
-    #sessiondir
-    #screenshot_cmd
-
-`systemctl enable slim.service`
-
 ### Video Drivers
 
 When upgrading simply uninstall everything and the reinstall everything.
@@ -198,7 +177,7 @@ su
 `systemctl enable nvidia-enable`
 
 ### Window Manager
-`pacman -S i3 bc conky`
+`pacman -S i3 i3-lock bc conky`
 
 `aura -A dmenu2`
 
@@ -206,13 +185,25 @@ su
 
     export LANG=en_US.UTF-8
 
+    if [ -d /etc/X11/xinit/xinitrc.d ]; then
+      for f in /etc/X11/xinit/xinitrc.d/*; do
+        [ -x "$f" ] && . "$f"
+      done
+      unset f
+    fi
+
     if [ -f $HOME/.Xresources ]; then
         xrdb -merge ~/.Xresources
     fi
 
     xbindkeys &
+    megasync &
+
+    sh /home/binarypie/.screenlayout/detect.sh
 
     exec i3
+
+    feh --bg-fill /home/binarypie/images/wallpaper/current.png
 
 ### Keyboard + Touchpad
 `pacman -S xbindkeys xf86-input-synaptics`
@@ -265,7 +256,7 @@ su
         XF86MonBrightnessUp
     "zscreen"
         Print
-    "slimlock"
+    "i3lock -i/home/binarypie/images/wallpaper/current.png"
         Mod4 + Print
     "systemctl suspend"
         Mod4 + XF86AudioMute
@@ -279,9 +270,9 @@ su
     options snd-hda-intel index=1 model=auto vid=8086 pid=0c0c
 
 ### Terminal
-`pacman -S urxvt urxvt-perls xclip xsel`
+`pacman -S xclip xsel`
 
-`aura -A urxvt-front-size-git`
+`aura -A termite`
 
 `vim .zshrc`
 
@@ -339,37 +330,95 @@ su
     *.color7: #b3b3b3
     *.color15: #e6e6e6
 
-    ! Font
-    URxvt*font: xft:Source Code Pro:style=regular:pixelsize=16
-    URxvt*boldFont: xft:Source Code Pro:style=semibold:pixelsize=16
-
-    ! Options
-    URxvt.scrollBar: false
-    URxvt.iso14755: false
-    URxvt.iso14755_52: false
-
     ! Xft settings ---------------------------------------------------------------
     Xft.antialias:  true
     Xft.rgba:       rgb
     Xft.hinting:    true
     Xft.hintstyle:  hintslight
 
-    ! URxvt
-    URxvt.selection-to-clipboard: true
-    URxvt.clipboard.autocopy: true
-    URxvt.url-select.launcher:  google-chrome-beta
-    URxvt.url-select.underline: true
-    URxvt.perl-ext: default,url-select,keyboard-select
-    URxvt.keysym.M-u: perl:url-select:select_next
-    URxvt.keysym.M-Escape: perl:keyboard-select:activate
-    URxvt.keysym.M-s: perl:keyboard-select:search
-
-    ! Dynamic Font Size
-    URxvt.perl-ext-common: font-size
-    URxvt.keysym.C-k: perl:font-size:incglobal
-    URxvt.keysym.C-j: perl:font-size:decglobal
-
 `xrdb merge .Xresources
+
+`vim .config/termite/config`
+
+    [options]
+    resize_grip = false
+    scroll_on_output = false
+    scroll_on_keystroke = true
+    audible_bell = false
+    mouse_autohide = false
+    allow_bold = true
+    dynamic_title = true
+    urgent_on_bell = true
+    clickable_url = true
+    font = Source Code Pro 14
+    scrollback_lines = 10000
+    search_wrap = true
+    #icon_name = terminal
+    #geometry = 640x480
+    
+    # "system", "on" or "off"
+    cursor_blink = system
+    
+    # "block", "underline" or "ibeam"
+    cursor_shape = block
+    
+    # $BROWSER is used by default
+    #browser = google-chrome-beta
+    
+    # set size hints for the window
+    #size_hints = false
+    
+    # emit escape sequences for other keys modified by Control
+    #modify_other_keys = false
+    
+    [colors]
+    background =   #000000
+    foreground =   #e6e6e6
+    foreground_bold = #ffffff
+    cursor =  #ffaa3e
+    highlight = #585858
+    
+    # Black
+    color0 = #0d1926
+    color8 = #585858
+    
+    # Red
+    color1 = #c0392b
+    color9 = #e74c3c
+    
+    # Green
+    color2 = #3aaf75
+    color10 = #72d5a3
+    
+    # Yellow
+    color3 = #ffaa3e
+    color11 = #efdd6f
+    
+    # Blue
+    color4 = #2980b9
+    color12 = #3498db
+    
+    # Magenta
+    color5 = #8e44ad
+    color13 = #9b59b6
+    
+    # Cyan
+    color6 = #00afff
+    color14 = #4DC5DC
+    
+    # White
+    color7 = #b3b3b3
+    color15 = #e6e6e6
+    
+    
+    [hints]
+    font = Source Code Pro 14
+    #padding = 2
+    #border = #3f3f3f
+    #border_width = 0.5
+    #roundness = 2.0
+    
+    # vim: ft=dosini cms=#%s
 
 ### Source Control
 `pacman -S git mercurial svn`
@@ -404,7 +453,7 @@ su
 `pacman -S gvim zathura zathura-pdf-mupdf`
 
 ### Images
-`pacman -S gimp imagemagick feh`
+`pacman -S gimp imagemagick feh pngcrush`
 
 `aura -A zscreen`
 
@@ -470,7 +519,7 @@ su
     [Service]
     User=%I
     Environment=DISPLAY=:0
-    ExecStart=/usr/bin/slimlock
+    ExecStart=/usr/bin/i3lock -i/home/binarypie/images/wallpaper/current.png
 
     [Install]
     WantedBy=sleep.target
