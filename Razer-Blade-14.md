@@ -132,9 +132,9 @@ When upgrading simply uninstall everything and the reinstall everything.
 
 `pacman -S xf86-video-modesetting dkms`
 su
-`aura -A nvidia-utils-beta lib32-nvidia-utils-beta`
+`aura -A nvidia-utils lib32-nvidia-utils`
 
-`aura -A nvidia-beta-dkms`
+`aura -A nvidia-dkms nvidia-hook`
 
 `pacman -S intel-dri xf86-video-intel bumblebee lib32-nvidia-utils lib32-intel-dri primus lib32-primus`
 
