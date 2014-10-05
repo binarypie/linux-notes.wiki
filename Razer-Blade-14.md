@@ -132,7 +132,7 @@ When upgrading simply uninstall everything and the reinstall everything.
 
 `pacman -S xf86-video-modesetting dkms`
 su
-`aura -A nvidia-utils lib32-nvidia-utils`
+`pacman -S nvidia nvidia-utils lib32-nvidia-utils`
 
 `aura -A nvidia-dkms nvidia-hook`
 
