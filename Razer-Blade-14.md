@@ -235,11 +235,11 @@ su
 
 `vim .xbindkeysrc`
 
-    "amixer -q set Master toggle"
+    "pulseaudio-ctl mute"
         XF86AudioMute
-    "amixer -q set Master 5-"
+    "pulseaudio-ctl down"
         XF86AudioLowerVolume
-    "amixer -q set Master 5+"
+    "pulseaudio-ctl up"
         XF86AudioRaiseVolume
     "xrandr --auto"
         m:0x40 + c:133
@@ -262,9 +262,13 @@ su
         Mod4 + XF86AudioMute
 
 ### Sound
-`pacman -S alsa-utils alsa-plugins lib32-alsa-plugins pulseaudio pulseaudio-alsa bluez bluez-libs`
+`pacman -S alsa-utils alsa-plugins lib32-alsa-plugins pulseaudio pulseaudio-alsa`
 
 `aura -A pasystray-git pulseaudio-ctl`
+
+### Bluetooth
+
+`pacman -S bluez bluez-libs`
 
 ### Terminal
 `pacman -S xclip xsel`
