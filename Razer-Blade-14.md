@@ -262,12 +262,9 @@ su
         Mod4 + XF86AudioMute
 
 ### Sound
-`pacman -S alsa-utils alsa-plugins lib32-alsa-plugins`
+`pacman -S alsa-utils alsa-plugins lib32-alsa-plugins pulseaudio pulseaudio-alsa bluez bluez-libs`
 
-`vim /etc/modprobe.d/sound.conf`
-
-    options snd-hda-intel power_save=0 index=0 model=auto vid=8086 pid=8c20
-    options snd-hda-intel index=1 model=auto vid=8086 pid=0c0c
+`aura -A pasystray-git pulseaudio-ctl`
 
 ### Terminal
 `pacman -S xclip xsel`
