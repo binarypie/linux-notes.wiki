@@ -1,1 +1,1 @@
-Welcome to the archpie wiki!
+Please see the page list.
