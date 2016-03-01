@@ -1,3 +1,5 @@
+Updated: http://pastebin.com/6DDYCbMd
+
 This guide assumes you've already created a working boot medium (usb, cd, etc..).
 
 ### Partition
